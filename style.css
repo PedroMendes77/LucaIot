@@ -1,0 +1,71 @@
+/* ======== RESET BÁSICO ======== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* ======== ESTILO GERAL ======== */
+  body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #1e90ff, #00bfff);
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* ======== TÍTULO ======== */
+  h1 {
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* ======== BOTÕES ======== */
+  button {
+    background: #fff;
+    color: #1e90ff;
+    border: none;
+    padding: 15px 35px;
+    margin: 10px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  button:hover {
+    background: #1e90ff;
+    color: #fff;
+    transform: scale(1.05);
+  }
+  
+  button:active {
+    transform: scale(0.95);
+  }
+  
+  /* ======== STATUS ======== */
+  #status {
+    margin-top: 25px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #fff;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+  }
+  
+  /* ======== ANIMAÇÃO DE FUNDO OPCIONAL ======== */
+  @keyframes pulse {
+    0% { background: #1e90ff; }
+    50% { background: #00bfff; }
+    100% { background: #1e90ff; }
+  }
+  
+  body {
+    animation: pulse 10s infinite alternate;
+  }
+  
