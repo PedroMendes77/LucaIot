@@ -1,71 +1,63 @@
-/* ======== RESET BÁSICO ======== */
+/* Reset básico */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-  }
-  
-  /* ======== ESTILO GERAL ======== */
-  body {
     font-family: "Poppins", sans-serif;
-    background: linear-gradient(135deg, #1e90ff, #00bfff);
-    color: #fff;
+}
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
     height: 100vh;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
-  }
-  
-  /* ======== TÍTULO ======== */
-  h1 {
-    margin-bottom: 30px;
-    font-size: 2.2rem;
-    letter-spacing: 1px;
-    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
-  }
-  
-  /* ======== BOTÕES ======== */
-  button {
-    background: #fff;
-    color: #1e90ff;
+    color: white;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    width: 350px;
+}
+
+h1 {
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.1em;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-around;
+}
+
+.btn {
+    padding: 15px 25px;
+    font-size: 1em;
     border: none;
-    padding: 15px 35px;
-    margin: 10px;
-    font-size: 18px;
-    border-radius: 8px;
+    border-radius: 10px;
     cursor: pointer;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-  }
-  
-  button:hover {
-    background: #1e90ff;
-    color: #fff;
+    color: white;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.btn.on {
+    background-color: #28a745;
+}
+
+.btn.off {
+    background-color: #dc3545;
+}
+
+.btn:hover {
     transform: scale(1.05);
-  }
-  
-  button:active {
-    transform: scale(0.95);
-  }
-  
-  /* ======== STATUS ======== */
-  #status {
-    margin-top: 25px;
-    font-size: 1.2rem;
-    font-weight: 500;
-    color: #fff;
-    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
-  }
-  
-  /* ======== ANIMAÇÃO DE FUNDO OPCIONAL ======== */
-  @keyframes pulse {
-    0% { background: #1e90ff; }
-    50% { background: #00bfff; }
-    100% { background: #1e90ff; }
-  }
-  
-  body {
-    animation: pulse 10s infinite alternate;
-  }
-  
+    opacity: 0.9;
+}

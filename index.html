@@ -1,42 +1,29 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <title>Controle de LED - Arduino</title>
-  <style>
-    body {
-      font-family: Arial;
-      text-align: center;
-      background-color: #f4f4f4;
-    }
-    button {
-      font-size: 18px;
-      padding: 10px 20px;
-      margin: 20px;
-      cursor: pointer;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Controle - LED Arduino</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Controle do LED</h1>
-  
-  <button onclick="ligarLED()">Ligar LED</button>
-  <button onclick="desligarLED()">Desligar LED</button>
 
-  <p id="status"></p>
+    <div class="container">
+        <h1>💡 Controle do LED - Arduino IoT</h1>
+        <p>Escolha uma ação abaixo para o aluno <strong>Carickas</strong>:</p>
 
-  <script>
-    const aluno = "Carickas"
-    
-    async function ligarLED() {
-      const res = await fetch("/ligar");
-      document.getElementById("status").innerText = await res.text();
-    }
+        <div class="buttons">
+            <form action="mysql_connect.php" method="POST">
+                <input type="hidden" name="estado" value="1">
+                <button type="submit" class="btn on">Ligar LED</button>
+            </form>
 
-    async function desligarLED() {
-      const res = await fetch("/desligar");
-      document.getElementById("status").innerText = await res.text();
-    }
-  </script>
+            <form action="mysql_connect.php" method="POST">
+                <input type="hidden" name="estado" value="0">
+                <button type="submit" class="btn off">Desligar LED</button>
+            </form>
+        </div>
+    </div>
+
 </body>
 </html>
